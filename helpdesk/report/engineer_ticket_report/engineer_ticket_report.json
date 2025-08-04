@@ -1,0 +1,128 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-29 22:00:00.000000",
+ "doctype": "Report",
+ "engine": "Python",
+ "field_order": "start_date,end_date,status,priority,agent_group,customer",
+ "filters": [
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "mandatory": 0,
+   "options": "",
+   "print_hide": 0,
+   "print_hide_if_no_value": 0,
+   "read_only": 0,
+   "report_hide": 0,
+   "reqd": 0,
+   "width": ""
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date",
+   "mandatory": 0,
+   "options": "",
+   "print_hide": 0,
+   "print_hide_if_no_value": 0,
+   "read_only": 0,
+   "report_hide": 0,
+   "reqd": 0,
+   "width": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "mandatory": 0,
+   "options": "Open\nReplied\nResolved\nClosed\nEngineer Alligned\nSpare Requested\nHold\nReopen",
+   "print_hide": 0,
+   "print_hide_if_no_value": 0,
+   "read_only": 0,
+   "report_hide": 0,
+   "reqd": 0,
+   "width": ""
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Link",
+   "label": "Priority",
+   "mandatory": 0,
+   "options": "HD Ticket Priority",
+   "print_hide": 0,
+   "print_hide_if_no_value": 0,
+   "read_only": 0,
+   "report_hide": 0,
+   "reqd": 0,
+   "width": ""
+  },
+  {
+   "fieldname": "agent_group",
+   "fieldtype": "Link",
+   "label": "Agent Group",
+   "mandatory": 0,
+   "options": "HD Team",
+   "print_hide": 0,
+   "print_hide_if_no_value": 0,
+   "read_only": 0,
+   "report_hide": 0,
+   "reqd": 0,
+   "width": ""
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "mandatory": 0,
+   "options": "HD Customer",
+   "print_hide": 0,
+   "print_hide_if_no_value": 0,
+   "read_only": 0,
+   "report_hide": 0,
+   "reqd": 0,
+   "width": ""
+  }
+ ],
+ "is_standard": "No",
+ "json": "",
+ "letter_head": "",
+ "modified": "2025-07-29 22:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Helpdesk",
+ "name": "Engineer Ticket Report",
+ "owner": "Administrator",
+ "page_break_after_each_section": 0,
+ "parent": null,
+ "parentfield": null,
+ "parenttype": null,
+ "print_function": "Standard",
+ "print_function_field": "",
+ "print_section_headings": "No",
+ "python_code": "",
+ "ref_doctype": "HD Ticket",
+ "report_function": "Script Report",
+ "report_name": "Engineer Ticket Report",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Agent"
+  },
+  {
+   "role": "Agent Manager"
+  },
+  {
+   "role": "Engineer"
+  }
+ ],
+ "script": "helpdesk.report.engineer_ticket_report.engineer_ticket_report.execute",
+ "show_percentage_stats": 1,
+ "standard": "No",
+ "style": "",
+ "subtitle": "",
+ "use_indentation": 0
+} 
